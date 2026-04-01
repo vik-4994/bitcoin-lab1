@@ -1,0 +1,16 @@
+.DS_Store
+
+# Nested source repository and local build output
+bitcoin-src/
+local-v021/
+
+# Old lab artifacts from the previous incorrect run
+bitcoin-data/
+best-block.json
+generated-blocks.json
+tx-decoded.json
+tx-raw.hex
+
+# Runtime data for the correct regtest node
+bitcoin-data-v021/regtest/
+bitcoin-data-v021/wallets/
